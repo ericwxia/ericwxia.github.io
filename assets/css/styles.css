@@ -439,11 +439,11 @@ main {
 
 /* Compact Portrait Frame */
 .portrait-card {
-  width: 144px;
-  max-width: 144px;
+  width: 148px;
+  max-width: 148px;
   margin-left: auto;
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 16px;
   overflow: hidden;
   box-shadow: var(--shadow-md);
   background: var(--bg-obsidian);
@@ -451,7 +451,7 @@ main {
 
 .portrait-frame {
   background: var(--bg-obsidian);
-  aspect-ratio: 760 / 826;
+  aspect-ratio: 1 / 1;
 }
 
 .portrait-frame img {
@@ -2224,8 +2224,8 @@ main {
   .portrait-card {
     order: -1;
     margin: 0;
-    width: 110px;
-    max-width: 110px;
+    width: 114px;
+    max-width: 114px;
   }
 
   .personal-layout {
