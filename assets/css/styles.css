@@ -1457,21 +1457,24 @@ main {
   line-height: 1.5;
 }
 
-/* Video Figure */
+/* Video Figure (avoid overflow:hidden parent clipping on iOS WebKit inline video) */
 .video-card {
   margin: 28px 0 36px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
-  overflow: hidden;
   box-shadow: var(--shadow-md);
 }
 
 .video-card video {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   background: #000000;
   display: block;
+  border-radius: calc(var(--radius-md) - 1px) calc(var(--radius-md) - 1px) 0 0;
+  transform: translateZ(0);
+  -webkit-transform: translateZ(0);
 }
 
 .video-card-4x3 {
@@ -1480,7 +1483,6 @@ main {
 
 .video-card-4x3 video {
   aspect-ratio: 4 / 3;
-  object-fit: cover;
 }
 
 .video-caption-meta {
@@ -1498,6 +1500,17 @@ main {
   font-size: 0.78rem;
   color: var(--ink-muted);
   border-top: 1px solid var(--border);
+  border-radius: 0 0 calc(var(--radius-md) - 1px) calc(var(--radius-md) - 1px);
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .video-card {
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+  }
+
+  .video-card video {
+    border-radius: 0;
+  }
 }
 
 /* Custom Audio Player Card (Zero browser-default range chrome) */
