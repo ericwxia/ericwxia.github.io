@@ -299,20 +299,20 @@ main {
   gap: 7px;
   padding: 5px 13px;
   border-radius: 999px;
-  background: var(--accent-soft);
-  border: 1px solid var(--accent-border);
-  color: var(--accent);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--ink-secondary);
   font-size: 0.86rem;
-  font-weight: 540;
+  font-weight: 500;
   letter-spacing: -0.005em;
   white-space: nowrap;
   transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
 }
 
 .scholar-pill:hover {
-  color: var(--accent-hover);
-  background: rgba(226, 198, 146, 0.15);
-  border-color: rgba(226, 198, 146, 0.52);
+  color: var(--ink);
+  background: var(--bg-subtle);
+  border-color: var(--border-strong);
   transform: translateY(-1px);
 }
 
