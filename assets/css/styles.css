@@ -289,41 +289,8 @@ main {
 .section-links {
   display: inline-flex;
   align-items: center;
-  gap: 14px;
+  gap: 20px;
   flex-shrink: 0;
-}
-
-.scholar-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 5px 13px;
-  border-radius: 999px;
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  color: var(--ink-secondary);
-  font-size: 0.86rem;
-  font-weight: 500;
-  letter-spacing: -0.005em;
-  white-space: nowrap;
-  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
-}
-
-.scholar-pill:hover {
-  color: var(--ink);
-  background: var(--bg-subtle);
-  border-color: var(--border-strong);
-  transform: translateY(-1px);
-}
-
-.scholar-pill .scholar-arrow {
-  opacity: 0.85;
-  transition: transform 0.16s ease, opacity 0.16s ease;
-}
-
-.scholar-pill:hover .scholar-arrow {
-  opacity: 1;
-  transform: translate(2px, -2px);
 }
 
 .section-more {
